@@ -27,7 +27,7 @@
   "devDependencies": {
     "@types/node": "^22.15.0",
     "esbuild": "^0.28.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "bin": {
     "doppelkey": "bin/doppelkey.js"
